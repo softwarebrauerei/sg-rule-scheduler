@@ -10,7 +10,7 @@ module creates one IAM role and one schedule per action and port (four by defaul
 
 ```hcl
 module "lb_night_close" {
-  source = "git::https://github.com/softwarebrauerei/sg-rule-scheduler.git?ref=main"
+  source = "git::https://github.com/softwarebrauerei/sg-rule-scheduler.git?ref=v1.0.0"
 
   security_group_id = aws_security_group.lb.id
 }
@@ -21,7 +21,7 @@ Europe/Zurich. Everything is overridable:
 
 ```hcl
 module "lb_night_close" {
-  source = "git::https://github.com/softwarebrauerei/sg-rule-scheduler.git?ref=main"
+  source = "git::https://github.com/softwarebrauerei/sg-rule-scheduler.git?ref=v1.0.0"
 
   security_group_id = aws_security_group.lb.id
   close_schedule    = "cron(0 23 * * ? *)"
