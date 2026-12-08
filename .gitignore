@@ -1,0 +1,16 @@
+# Terraform working directory and state
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# Lock file belongs to the root configuration that uses this module, not the module
+.terraform.lock.hcl
+
+# Variable files may hold secrets
+*.tfvars
+*.tfvars.json
+
+# macOS
+.DS_Store
